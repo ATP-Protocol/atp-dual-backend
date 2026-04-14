@@ -1,0 +1,8 @@
+src/
+*.test.ts
+*.spec.ts
+node_modules/
+.gitignore
+tsconfig.json
+vitest.config.ts
+.editorconfig
